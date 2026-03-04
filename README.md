@@ -25,10 +25,32 @@ Stops the AI from being lazy. Prevents placeholder comments, skipped code blocks
 
 ## How to Use
 
-1. Copy the `SKILL.md` file from the skill folder you need into your project.
-2. Tell your AI to read and follow it. In most editors you can just reference it directly (e.g. `@SKILL.md` in Cursor).
+### Quick Start
+
+1. Copy the `SKILL.md` file from the skill folder you need into your project root.
+2. Tell your AI to read and follow it.
 
 That's it. The AI reads the file and follows the rules.
+
+### Editor Setup
+
+**Cursor** — Reference the file in chat with `@SKILL.md`. You can also add it to `.cursorrules` so it's always loaded.
+
+**Claude Code** — Place `SKILL.md` in your project root. You can reference it in your `CLAUDE.md` file by adding a line like:
+
+```
+Follow the rules in SKILL.md for all frontend work.
+```
+
+**Windsurf / Other AI editors** — Paste the contents of `SKILL.md` into your editor's system prompt or rules file, or reference it in the chat when asking the AI to build frontend code.
+
+### Which Skill Should I Use?
+
+- **Starting a new project?** → Use `taste-skill` (and optionally `output-skill`)
+- **Improving an existing project?** → Use `redesign-skill` (and optionally `output-skill`)
+- **AI keeps writing placeholder code?** → Add `output-skill`
+
+You can combine skills. For example, copy both `taste-skill/SKILL.md` and `output-skill/SKILL.md` into your project and reference both.
 
 ## Settings (taste-skill only)
 
